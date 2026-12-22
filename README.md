@@ -1,8 +1,8 @@
 # Legacy Explorer
 
 A community addon for [Polestar](https://polestar.guide), the leveling guide
-addon for World of Warcraft: Forever, by Luca Nerlich. It is a separate addon
-with Luca Nerlich's own guides; it is not made by Polestar.
+addon for World of Warcraft: Forever. It is a separate addon with its own
+guides; it is not made by Polestar.
 
 Earn the Explorer Legacy Point. In Forever that point is given for **Explore
 Azeroth**: uncover every area of every zone map in Eastern Kingdoms and
@@ -35,10 +35,10 @@ Azeroth is the two continents.
    **Explore Azeroth · Zephras Isle**. Options > Community guides
    (`/polestar packs`) turns the addon on or off.
 
-Coordinates are the Forever client's map-overlay centres. Credits: Luca
-Nerlich. Licence: CC-BY-4.0 (see `LICENSE`).
+Coordinates are the Forever client's map-overlay centres. Licence: CC-BY-4.0
+(see `LICENSE`).
 
-This addon is supported by Luca Nerlich, not by Polestar: report its problems
+This addon is supported separately from Polestar: report its problems
 at https://github.com/LucaNerlich/legacy-explorer.
 
 ## For authors
