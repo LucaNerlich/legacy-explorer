@@ -9,6 +9,7 @@ coords live
 zone Loch Modan
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Loch Modan toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/wetlands
 
 step Loch Modan (1/2)
   tip 11 areas to discover here, around levels 10-18. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

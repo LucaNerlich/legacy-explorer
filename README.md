@@ -9,7 +9,9 @@ Azeroth**: uncover every area of every zone map in Eastern Kingdoms and
 Kalimdor on one character, including Riverglades, Mount Hyjal and
 Shen'dralas. This pack has one guide per zone. Open the zone you are in;
 Polestar's arrow walks you to each map area, and areas you already found
-tick themselves off.
+tick themselves off. When that zone is done, the guide opens the next zone
+on the circuit. A zone you already finished completes at once and passes
+you on.
 
 A community pack is plain `.guide` files. Polestar cannot run another addon's
 Lua, so this pack does not recreate a live nearest-area overlay, a Legacy

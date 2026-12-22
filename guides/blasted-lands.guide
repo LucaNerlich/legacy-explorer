@@ -9,6 +9,7 @@ coords live
 zone Blasted Lands
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Blasted Lands toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/burning-steppes
 
 step Blasted Lands (1/2)
   tip 9 areas to discover here, around levels 46-60. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

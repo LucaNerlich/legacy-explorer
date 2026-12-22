@@ -17,6 +17,55 @@ const ZONES = JSON.parse(fs.readFileSync(path.join(POLESTAR, 'data/forever/zones
 
 const CONTINENT = { 1415: 'Eastern Kingdoms', 1414: 'Kalimdor', 2521: 'Zephras Isle' };
 
+// After a zone is done, hand over to the next zone on this exploration circuit.
+// Starter zones join the same circuit; a zone already explored finishes at once
+// and passes the player on. Zephras Isle stays on its own: Explore Azeroth is
+// the two continents.
+const NEXT = {
+	'Dun Morogh': 'Loch Modan',
+	'Loch Modan': 'Wetlands',
+	'Elwynn Forest': 'Westfall',
+	Westfall: 'Redridge Mountains',
+	'Redridge Mountains': 'Duskwood',
+	Duskwood: 'Stranglethorn Vale',
+	Wetlands: 'Arathi Highlands',
+	'Tirisfal Glades': 'Silverpine Forest',
+	'Silverpine Forest': 'Hillsbrad Foothills',
+	'Hillsbrad Foothills': 'Alterac Mountains',
+	'Alterac Mountains': 'Arathi Highlands',
+	'Arathi Highlands': 'The Hinterlands',
+	'The Hinterlands': 'Stranglethorn Vale',
+	'Stranglethorn Vale': 'Swamp of Sorrows',
+	'Swamp of Sorrows': 'Riverglades',
+	Riverglades: 'Badlands',
+	Badlands: 'Searing Gorge',
+	'Searing Gorge': 'Blasted Lands',
+	'Blasted Lands': 'Burning Steppes',
+	'Burning Steppes': 'Western Plaguelands',
+	'Western Plaguelands': 'Eastern Plaguelands',
+	'Eastern Plaguelands': 'Deadwind Pass',
+	'Deadwind Pass': 'Durotar',
+	Teldrassil: 'Darkshore',
+	Darkshore: 'Ashenvale',
+	Durotar: 'The Barrens',
+	Mulgore: 'The Barrens',
+	'The Barrens': 'Stonetalon Mountains',
+	'Stonetalon Mountains': 'Ashenvale',
+	Ashenvale: 'Thousand Needles',
+	'Thousand Needles': 'Desolace',
+	Desolace: 'Dustwallow Marsh',
+	'Dustwallow Marsh': 'Feralas',
+	Feralas: 'Tanaris',
+	Tanaris: "Un'Goro Crater",
+	"Un'Goro Crater": 'Felwood',
+	Felwood: 'Moonglade',
+	Moonglade: 'Azshara',
+	Azshara: 'Winterspring',
+	Winterspring: 'Silithus',
+	Silithus: 'Mount Hyjal',
+	'Mount Hyjal': "Shen'dralas",
+};
+
 const ALLIANCE_TOWNS = new Set([
 	'Northshire Valley', 'Goldshire', 'Stormwind City', 'Coldridge Valley', 'Kharanos',
 	'Gates of Ironforge', 'Ironforge', 'Thelsamar', 'Sentinel Hill', 'Lakeshire', 'Darkshire',
@@ -138,6 +187,8 @@ function exploreLine(overlay) {
 
 function writeGuide(zone, overlays) {
 	const id = `azeroth-explorer/${slug(zone.name)}`;
+	const nextName = NEXT[zone.name];
+	const nextId = nextName ? `azeroth-explorer/${slug(nextName)}` : null;
 	const levels = knownLevels(overlays);
 	const lo = levels.length ? Math.max(1, Math.min(...levels)) : 0;
 	const hi = levels.length ? Math.min(60, Math.max(...levels)) : 0;
@@ -159,6 +210,7 @@ function writeGuide(zone, overlays) {
 		`keywords Explorer, Legacy, Explore Azeroth, ${continent}, discovery`,
 		`why Uncover every area of ${zone.name} toward Explore Azeroth and the Explorer Legacy Point.`,
 	];
+	if (nextId) lines.push(`next ${nextId}`);
 	lines.push('');
 
 	const steps = chunks(route, 6);
@@ -213,6 +265,26 @@ async function main() {
 	const zones = Object.keys(loaded.areas)
 		.map((id) => ZONES[id])
 		.filter(Boolean);
+
+	const names = new Set(zones.map((zone) => zone.name));
+	for (const [from, to] of Object.entries(NEXT)) {
+		if (!names.has(from) || !names.has(to)) {
+			throw new Error(`next ${from} -> ${to} names a zone this pack does not write`);
+		}
+	}
+	for (const zone of zones) {
+		if (zone.name === 'Zephras Isle' || zone.name === "Shen'dralas") continue;
+		if (!NEXT[zone.name]) throw new Error(`no next zone after ${zone.name}`);
+	}
+	for (const start of Object.keys(NEXT)) {
+		const seen = new Set();
+		let cur = start;
+		while (cur) {
+			if (seen.has(cur)) throw new Error(`next circuit loops at ${cur}`);
+			seen.add(cur);
+			cur = NEXT[cur];
+		}
+	}
 
 	const written = [];
 	for (const zone of zones.sort((a, b) => a.name.localeCompare(b.name))) {

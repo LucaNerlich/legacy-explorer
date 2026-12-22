@@ -9,6 +9,7 @@ coords live
 zone Hillsbrad Foothills
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Hillsbrad Foothills toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/alterac-mountains
 
 step Hillsbrad Foothills (1/2)
   tip 12 areas to discover here, around levels 20-31. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

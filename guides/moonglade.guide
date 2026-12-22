@@ -9,6 +9,7 @@ coords live
 zone Moonglade
 keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
 why Uncover every area of Moonglade toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/azshara
 
 step Moonglade
   tip 1 area to discover here, around level 15. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

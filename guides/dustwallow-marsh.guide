@@ -9,6 +9,7 @@ coords live
 zone Dustwallow Marsh
 keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
 why Uncover every area of Dustwallow Marsh toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/feralas
 
 step Dustwallow Marsh
   tip 7 areas to discover here, around levels 36-60. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

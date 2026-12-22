@@ -9,6 +9,7 @@ coords live
 zone Wetlands
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Wetlands toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/arathi-highlands
 
 step Wetlands (1/3)
   tip 15 areas to discover here, around levels 20-30. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

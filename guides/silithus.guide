@@ -9,6 +9,7 @@ coords live
 zone Silithus
 keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
 why Uncover every area of Silithus toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/mount-hyjal
 
 step Silithus (1/2)
   tip 7 areas to discover here, around level 55. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

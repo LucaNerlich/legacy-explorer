@@ -9,6 +9,7 @@ coords live
 zone Burning Steppes
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Burning Steppes toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/western-plaguelands
 
 step Burning Steppes (1/2)
   tip 10 areas to discover here, around levels 50-59. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

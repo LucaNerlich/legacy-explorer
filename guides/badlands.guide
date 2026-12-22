@@ -9,6 +9,7 @@ coords live
 zone Badlands
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Badlands toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/searing-gorge
 
 step Badlands (1/3)
   tip 14 areas to discover here, around levels 36-45. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

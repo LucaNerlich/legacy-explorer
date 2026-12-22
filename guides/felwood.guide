@@ -9,6 +9,7 @@ coords live
 zone Felwood
 keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
 why Uncover every area of Felwood toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/moonglade
 
 step Felwood (1/2)
   tip 12 areas to discover here, around levels 47-54. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

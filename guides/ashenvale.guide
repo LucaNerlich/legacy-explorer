@@ -9,6 +9,7 @@ coords live
 zone Ashenvale
 keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
 why Uncover every area of Ashenvale toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/thousand-needles
 
 step Ashenvale (1/3)
   tip 18 areas to discover here, around levels 19-29. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

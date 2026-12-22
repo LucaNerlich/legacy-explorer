@@ -9,6 +9,7 @@ coords live
 zone Searing Gorge
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Searing Gorge toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/blasted-lands
 
 step Searing Gorge (1/2)
   tip 7 areas to discover here, around levels 43-56. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

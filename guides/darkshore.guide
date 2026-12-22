@@ -9,6 +9,7 @@ coords live
 zone Darkshore
 keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
 why Uncover every area of Darkshore toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/ashenvale
 
 step Darkshore (1/2)
   tip 9 areas to discover here, around levels 11-19. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

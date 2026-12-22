@@ -9,6 +9,7 @@ coords live
 zone Arathi Highlands
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Arathi Highlands toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/the-hinterlands
 
 step Arathi Highlands (1/3)
   tip 16 areas to discover here, around levels 30-40. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.

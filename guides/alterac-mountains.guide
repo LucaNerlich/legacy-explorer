@@ -9,6 +9,7 @@ coords live
 zone Alterac Mountains
 keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
 why Uncover every area of Alterac Mountains toward Explore Azeroth and the Explorer Legacy Point.
+next azeroth-explorer/arathi-highlands
 
 step Alterac Mountains (1/3)
   tip 15 areas to discover here, around levels 27-39. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
