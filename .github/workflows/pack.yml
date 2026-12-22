@@ -13,8 +13,8 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
       - name: Install Lua 5.1
@@ -25,13 +25,13 @@ jobs:
           git clone --depth 1 "https://github.com/Polestar-Guides/polestar.git" "$RUNNER_TEMP/polestar"
           echo "sha=$(git -C "$RUNNER_TEMP/polestar" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Cache Cargo
-        uses: Swatinem/rust-cache@v2
+        uses: Swatinem/rust-cache@v2.9.3
         with:
           workspaces: ${{ runner.temp }}/polestar/rust
           shared-key: polestar
       - name: Restore Polestar build
         id: polestar-cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6.1.0
         with:
           path: |
             ${{ runner.temp }}/polestar/rust/target/release/forge
@@ -62,7 +62,7 @@ jobs:
           echo "$RUNNER_TEMP/polestar/rust/target/release" >> "$GITHUB_PATH"
       - name: Save Polestar build
         if: github.event_name == 'push' && steps.polestar-cache.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6.1.0
         with:
           path: |
             ${{ runner.temp }}/polestar/rust/target/release/forge
@@ -79,7 +79,7 @@ jobs:
         run: forge release pack
       - name: Keep the zip for the release
         if: startsWith(github.ref, 'refs/tags/v')
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: pack
           path: dist/*.zip
@@ -92,7 +92,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8.0.2
         with:
           name: pack
           path: dist
