@@ -19,22 +19,57 @@ jobs:
           node-version: 24
       - name: Install Lua 5.1
         run: sudo apt-get update && sudo apt-get install -y lua5.1
+      - name: Clone Polestar
+        id: polestar
+        run: |
+          git clone --depth 1 "https://github.com/Polestar-Guides/polestar.git" "$RUNNER_TEMP/polestar"
+          echo "sha=$(git -C "$RUNNER_TEMP/polestar" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Cache Cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: ${{ runner.temp }}/polestar/rust
+          shared-key: polestar
+      - name: Restore Polestar build
+        id: polestar-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ${{ runner.temp }}/polestar/rust/target/release/forge
+            ${{ runner.temp }}/polestar/data/forever
+            ${{ runner.temp }}/polestar/data/sources
+            ${{ runner.temp }}/questiedb.zip
+          key: polestar-pack-${{ runner.os }}-${{ steps.polestar.outputs.sha }}-questiedb-1.1.12
       # QuestieDB's Forever store: Forever's own quests, NPCs and items. Its release zip, pinned by
       # version and SHA-256 and checked before it is unpacked; a newer release goes here and in
       # .devcontainer/devcontainer.json.
       - name: QuestieDB
         run: |
-          curl -sSfL --retry 3 -o "$RUNNER_TEMP/questiedb.zip" https://github.com/Questie/QuestieDB/releases/download/v1.1.12/QuestieDB-1.1.12-Forever.zip
+          if [ ! -f "$RUNNER_TEMP/questiedb.zip" ]; then
+            curl -sSfL --retry 3 -o "$RUNNER_TEMP/questiedb.zip" https://github.com/Questie/QuestieDB/releases/download/v1.1.12/QuestieDB-1.1.12-Forever.zip
+          fi
           echo "1655d0cd8eb0354f3b0cbcc4b709cc51b14dfde514208b3c4f851b503f45e070  $RUNNER_TEMP/questiedb.zip" | sha256sum -c -
           unzip -q -o "$RUNNER_TEMP/questiedb.zip" -d "$RUNNER_TEMP/questiedb"
       - name: Install Polestar
         run: |
-          git clone --depth 1 "https://github.com/Polestar-Guides/polestar.git" "$RUNNER_TEMP/polestar"
           cd "$RUNNER_TEMP/polestar"
           npm link
-          cargo build --release --locked --manifest-path rust/Cargo.toml -p forge
-          rust/target/release/forge data build --no-web-xp --no-web-zones --questie "$RUNNER_TEMP/questiedb/QuestieDB"
+          if [ ! -x rust/target/release/forge ]; then
+            cargo build --release --locked --manifest-path rust/Cargo.toml -p forge
+          fi
+          if [ ! -d data/forever ]; then
+            rust/target/release/forge data build --no-web-xp --no-web-zones --questie "$RUNNER_TEMP/questiedb/QuestieDB"
+          fi
           echo "$RUNNER_TEMP/polestar/rust/target/release" >> "$GITHUB_PATH"
+      - name: Save Polestar build
+        if: github.event_name == 'push' && steps.polestar-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ${{ runner.temp }}/polestar/rust/target/release/forge
+            ${{ runner.temp }}/polestar/data/forever
+            ${{ runner.temp }}/polestar/data/sources
+            ${{ runner.temp }}/questiedb.zip
+          key: polestar-pack-${{ runner.os }}-${{ steps.polestar.outputs.sha }}-questiedb-1.1.12
       - name: Lint
         run: forge guide lint --format github
       - name: Playtest
