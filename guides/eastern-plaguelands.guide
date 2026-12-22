@@ -1,0 +1,43 @@
+# Eastern Plaguelands: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/eastern-plaguelands
+title Eastern Plaguelands
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Eastern Plaguelands
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Eastern Plaguelands toward Explore Azeroth and the Explorer Legacy Point.
+
+step Eastern Plaguelands (1/4)
+  tip 23 areas to discover here, around levels 54-59. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 20.5,54.3 "The Marris Stead"
+  explore 7.7,60.3 "Thondroril River"
+  explore 33.8,62.3 "Crown Guard Tower"
+  explore 40.4,52 "The Fungal Vale"
+  explore 51.9,49.8 "Blackwood Lake"
+  explore 52.9,54.9 "Corin's Crossing"
+
+step Eastern Plaguelands (2/4)
+  explore 63.6,56.1 "The Infectis Scar"
+  explore 73.3,54.6 "Light's Hope Chapel"
+  explore 83.8,65.1 "New Avalon"
+  explore 68.4,76.4 "Tyr's Hand"
+  explore 53.8,74 "Lake Mereldar"
+  explore 44.8,68.9 "Pestilent Scar"
+
+step Eastern Plaguelands (3/4)
+  explore 32.8,77.9 "Darrowshire"
+  explore 28.4,84.6 "The Undercroft"
+  explore 17.7,32.2 "Terrordale"
+  explore 30.5,25.8 "Plaguewood"
+  explore 31.2,15.3 "Stratholme"
+  explore 52.9,16.5 "Quel'Lithien Lodge"
+
+step Eastern Plaguelands (4/4)
+  explore 57.9,28.4 "Northpass Tower"
+  explore 60.3,38.9 "Eastwall Tower"
+  explore 70.6,31.8 "Northdale"
+  explore 84.3,41.5 "The Noxious Glade"
+  explore 73.1,14.6 "Zul'Mashar"

@@ -1,0 +1,27 @@
+# Redridge Mountains: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/redridge-mountains
+title Redridge Mountains
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Redridge Mountains
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Redridge Mountains toward Explore Azeroth and the Explorer Legacy Point.
+
+step Redridge Mountains (1/2)
+  tip 11 areas to discover here, around levels 15-25. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 21.4,45.3 "Lakeshire" -- Alliance town: Horde characters only need to touch its edge
+  explore 23.4,28.7 "Redridge Canyons / Rethban Caverns" -- any one of these names counts
+  explore 34.1,14.7 "Render's Camp / Render's Rock" -- any one of these names counts
+  explore 47.9,42.7 "Alther's Mill"
+  explore 42,59.8 "Lake Everstill"
+  explore 37.3,76.9 "Lakeridge Highway"
+
+step Redridge Mountains (2/2)
+  explore 11.9,73.3 "Three Corners"
+  explore 62.3,56.9 "Stonewatch / Stonewatch Tower" -- any one of these names counts
+  explore 73.2,67.2 "Stonewatch Falls"
+  explore 70.4,79.1 "Render's Valley"
+  explore 71.1,42 "Galardell Valley / Tower of Ilgalar" -- any one of these names counts

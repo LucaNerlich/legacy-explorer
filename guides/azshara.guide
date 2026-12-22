@@ -1,0 +1,39 @@
+# Azshara: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/azshara
+title Azshara
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Azshara
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Azshara toward Explore Azeroth and the Explorer Legacy Point.
+
+step Azshara (1/4)
+  tip 19 areas to discover here, around levels 42-55. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 58.1,91.7 "The Ruined Reaches"
+  explore 70.6,85 "Ravencrest Monument"
+  explore 58.4,71.9 "Southridge Beach"
+  explore 43.2,80.1 "Lake Mennar"
+  explore 29.4,71.5 "Forlorn Ridge"
+  explore 17.5,74.9 "Shadowsong Shrine"
+
+step Azshara (2/4)
+  explore 20.7,60.3 "Haldarr Encampment"
+  explore 21.5,50.5 "Valormok" -- Horde town: Alliance characters only need to touch its edge
+  explore 36.7,54.3 "Ruins of Eldarath"
+  explore 45.7,46 "The Shattered Strand"
+  explore 37.7,37.4 "Timbermaw Hold"
+  explore 46.9,28.4 "Ursolan"
+
+step Azshara (3/4)
+  explore 60.9,28.8 "Thalassian Base Camp"
+  explore 57.9,18 "Legashi Encampment"
+  explore 66.12,9.07 "Jagged Reef"
+  explore 76.6,19.5 "Bitter Reaches"
+  explore 88.3,30.3 "Tower of Eldara"
+  explore 76.6,41.2 "Temple of Arkkoran"
+
+step Azshara (4/4)
+  explore 58.9,54.6 "Bay of Storms"

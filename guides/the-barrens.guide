@@ -1,0 +1,47 @@
+# The Barrens: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/the-barrens
+title The Barrens
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone The Barrens
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of The Barrens toward Explore Azeroth and the Explorer Legacy Point.
+
+step The Barrens (1/5)
+  tip 25 areas to discover here, around levels 10-33. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 45.7,61 "Camp Taurajo" -- Horde town: Alliance characters only need to touch its edge
+  explore 50.6,58.4 "Bramblescar"
+  explore 55.9,51.3 "Raptor Grounds"
+  explore 61.1,55.4 "Northwatch Hold"
+  explore 63.6,45.3 "The Merchant Coast"
+  explore 62.6,37.4 "Ratchet"
+
+step The Barrens (2/5)
+  explore 55.6,42.7 "The Stagnant Oasis"
+  explore 46.7,38.9 "Lushwater Oasis"
+  explore 43.2,48.3 "Agama'gor"
+  explore 37.4,28.4 "Honor's Stand"
+  explore 45.4,23.6 "The Forgotten Pools"
+  explore 48.4,18.3 "Dreadmist Peak"
+
+step The Barrens (3/5)
+  explore 55.6,19.1 "Grol'dom Farm"
+  explore 61.1,21.3 "Far Watch Post"
+  explore 56.9,28.4 "Thorn Hill"
+  explore 51.6,28.4 "The Crossroads" -- Horde town: Alliance characters only need to touch its edge
+  explore 39.7,14.6 "The Dry Hills"
+  explore 47.9,6.7 "The Mor'shan Rampart"
+
+step The Barrens (4/5)
+  explore 55.4,7.5 "The Sludge Fen"
+  explore 61.9,6.7 "Boulder Lode Mine"
+  explore 46.2,70.7 "Field of Giants"
+  explore 41.7,79 "Blackthorn Ridge"
+  explore 47.7,83.8 "Bael Modan"
+  explore 48.9,91.7 "Razorfen Downs"
+
+step The Barrens (5/5)
+  explore 40.9,88.3 "Razorfen Kraul"

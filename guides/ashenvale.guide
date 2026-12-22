@@ -1,0 +1,36 @@
+# Ashenvale: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/ashenvale
+title Ashenvale
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Ashenvale
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Ashenvale toward Explore Azeroth and the Explorer Legacy Point.
+
+step Ashenvale (1/3)
+  tip 18 areas to discover here, around levels 19-29. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 29.2,25.8 "Maestra's Post"
+  explore 36.9,36.7 "Thistlefur Village"
+  explore 46.4,46.8 "Iris Lake"
+  explore 37.2,51.6 "Astranaar" -- Alliance town: Horde characters only need to touch its edge
+  explore 22.2,52.8 "The Shrine of Aessina"
+  explore 26.7,63.6 "Fire Scar Shrine"
+
+step Ashenvale (2/3)
+  explore 33.4,67.4 "The Ruins of Stardust"
+  explore 49.4,73.4 "Mystral Lake"
+  explore 69.1,82 "Fallen Sky Lake"
+  explore 83.1,77.5 "Felfire Hill"
+  explore 91.1,59.1 "Warsong Lumber Camp"
+  explore 81.8,48.3 "Satyrnaar"
+
+step Ashenvale (3/3)
+  explore 71.62,49.81 "Night Run"
+  explore 60.9,51.6 "Raynewood Retreat"
+  explore 52.75,37.59 "The Howling Vale"
+  explore 20.5,40.4 "Lake Falathim"
+  explore 13,22.1 "The Zoram Strand"
+  explore 93.8,36.3 "Bough Shadow"

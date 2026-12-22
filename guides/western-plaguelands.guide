@@ -1,0 +1,31 @@
+# Western Plaguelands: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/western-plaguelands
+title Western Plaguelands
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Western Plaguelands
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Western Plaguelands toward Explore Azeroth and the Explorer Legacy Point.
+
+step Western Plaguelands (1/3)
+  tip 13 areas to discover here, around levels 46-57. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 67.6,38.5 "Thondroril River"
+  explore 65.1,42.3 "The Weeping Cave"
+  explore 62.9,57.3 "Gahrron's Withering"
+  explore 53.4,65.5 "The Writhing Haunt"
+  explore 43.7,69.2 "Ruins of Andorhal"
+  explore 51.6,79.3 "Sorrow Hill"
+
+step Western Plaguelands (2/3)
+  explore 68.4,73.7 "Darrowmere Lake"
+  explore 68.9,75.2 "Caer Darrow"
+  explore 46.4,52.8 "Dalson's Tears"
+  explore 37.4,55.8 "Felstone Field"
+  explore 26.4,58 "The Bulwark"
+  explore 47.4,36.3 "Northridge Lumber Camp"
+
+step Western Plaguelands (3/3)
+  explore 47.2,18 "Hearthglen"

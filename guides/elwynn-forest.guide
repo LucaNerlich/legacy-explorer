@@ -1,0 +1,28 @@
+# Elwynn Forest: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/elwynn-forest
+title Elwynn Forest
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Elwynn Forest
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Elwynn Forest toward Explore Azeroth and the Explorer Legacy Point.
+
+step Elwynn Forest (1/2)
+  tip 12 areas to discover here, around levels 5-10. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 51.1,42.3 "Northshire Valley" -- Alliance town: Horde characters only need to touch its edge
+  explore 52.6,64 "Crystal Lake"
+  explore 41.2,64.7 "Goldshire" -- Alliance town: Horde characters only need to touch its edge
+  explore 38.4,84.2 "Fargodeep Mine"
+  explore 25,81.6 "Forest's Edge"
+  explore 53.6,83.1 "Jerod's Landing"
+
+step Elwynn Forest (2/2)
+  explore 67.4,79.3 "Brackwell Pumpkin Patch"
+  explore 67.6,66.6 "Tower of Azora"
+  explore 83.6,66.2 "Eastvale Logging Camp"
+  explore 85.1,80.5 "Ridgepoint Tower"
+  explore 75.1,49.8 "Stone Cairn Lake"
+  explore 24.2,35.6 "Stormwind City / Valley of Heroes / Stormwind Mountains" -- any one of these names counts; Alliance town: Horde characters only need to touch its edge

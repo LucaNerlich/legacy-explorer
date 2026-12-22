@@ -1,0 +1,26 @@
+# Burning Steppes: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/burning-steppes
+title Burning Steppes
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Burning Steppes
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Burning Steppes toward Explore Azeroth and the Explorer Legacy Point.
+
+step Burning Steppes (1/2)
+  tip 10 areas to discover here, around levels 50-59. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 81.3,41.5 "Dreadmaul Rock"
+  explore 88.6,35.9 "Terror Wing Path"
+  explore 65.1,34.4 "Ruins of Thaurissan"
+  explore 43.7,35.2 "Blackrock Stronghold" -- Elite Blackrock orcs. Discover it from the edge.
+  explore 29.9,31.8 "Blackrock Mountain"
+  explore 15.7,32.2 "Altar of Storms"
+
+step Burning Steppes (2/2)
+  explore 27.9,65.5 "Draco'dar"
+  explore 50.1,56.5 "The Pillar of Ash"
+  explore 75.1,68.5 "Blackrock Pass"
+  explore 88.6,64.7 "Morgan's Vigil" -- Alliance town: Horde characters only need to touch its edge

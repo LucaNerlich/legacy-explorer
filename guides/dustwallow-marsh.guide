@@ -1,0 +1,24 @@
+# Dustwallow Marsh: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/dustwallow-marsh
+title Dustwallow Marsh
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Dustwallow Marsh
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Dustwallow Marsh toward Explore Azeroth and the Explorer Legacy Point.
+
+step Dustwallow Marsh
+  tip 7 areas to discover here, around levels 36-60. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 36.9,22.8 "Brackenwall Village / Darkmist Cavern / Bluefen" -- any one of these names counts; Horde town: Alliance characters only need to touch its edge
+  explore 53.9,22.8 "Witch Hill / Dreadmurk Shore / North Point Tower / Dustwallow Bay" -- any one of these names counts
+  explore 44.4,48.7 "The Quagmire / Beezil's Wreck / Tidefury Cove" -- any one of these names counts
+  explore 36.9,61.4 "The Den of Flame / Stonemaul Ruins / Bloodfen Burrow / The Dragonmurk" -- any one of these names counts
+  explore 52.6,75.2 "Wyrmbog / Tidefury Cove" -- any one of these names counts
+  explore 68.1,51.3 "Theramore Isle / Sentry Point" -- any one of these names counts; Alliance town: Horde characters only need to touch its edge
+
+step Dustwallow Marsh: later areas
+  tip These areas sit at level 60 or above. Skip this step and come back when the zone is safe.
+  explore 75.6,17.6 "Alcaz Island"

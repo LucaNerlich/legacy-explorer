@@ -1,0 +1,49 @@
+# Stranglethorn Vale: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/stranglethorn-vale
+title Stranglethorn Vale
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Stranglethorn Vale
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Stranglethorn Vale toward Explore Azeroth and the Explorer Legacy Point.
+
+step Stranglethorn Vale (1/5)
+  tip 27 areas to discover here, around levels 30-50. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 37.4,5.6 "Rebel Camp"
+  explore 34.2,13.1 "Nesingwary's Expedition"
+  explore 34.4,21 "Kal'ai Ruins"
+  explore 29.4,19.8 "Bal'lal Ruins"
+  explore 31.7,27.3 "Grom'gol Base Camp" -- Horde town: Alliance characters only need to touch its edge
+  explore 36.9,29.6 "Mizjah Ruins"
+
+step Stranglethorn Vale (2/5)
+  explore 41.7,31.1 "Balia'mah Ruins"
+  explore 49.4,29.9 "Mosh'Ogg Ogre Mound" -- Elite ogres live here. Discover the mound from its edge.
+  explore 44.2,19.8 "Venture Co. Base Camp"
+  explore 40.4,18.7 "Lake Nazferiti"
+  explore 45.4,9.4 "Kurzen's Compound"
+  explore 59.9,18.7 "Zul'Gurub"
+
+step Stranglethorn Vale (3/5)
+  explore 46.7,42.3 "Ruins of Zul'Mamwe"
+  explore 40.7,41.2 "Ziata'jai Ruins"
+  explore 40.9,50.5 "Crystalvein Mine"
+  explore 35.7,51.6 "Ruins of Jubuwal"
+  explore 39.7,59.1 "Ruins of Aboraz"
+  explore 33.7,64.4 "Mistvale Valley"
+
+step Stranglethorn Vale (4/5)
+  explore 25.7,62.5 "Nek'mani Wellspring"
+  explore 26.9,53.5 "Bloodsail Compound"
+  explore 29.4,44.2 "Gurubashi Arena" -- The arena ring is free-for-all PvP.
+  explore 24.2,27.7 "The Vile Reef"
+  explore 21.2,15 "Zuuldaia Ruins"
+  explore 25.9,12.4 "Ruins of Zul'Kunda"
+
+step Stranglethorn Vale (5/5)
+  explore 26.2,74.1 "Booty Bay"
+  explore 32.4,79.3 "Wild Shore"
+  explore 38.9,82.3 "Jaguero Isle"

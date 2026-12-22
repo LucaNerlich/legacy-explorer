@@ -1,0 +1,31 @@
+# Duskwood: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/duskwood
+title Duskwood
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Duskwood
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Duskwood toward Explore Azeroth and the Explorer Legacy Point.
+
+step Duskwood (1/3)
+  tip 13 areas to discover here, around levels 10-30. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 54.6,21.3 "The Darkened Bank"
+  explore 47.7,40.4 "Twilight Grove"
+  explore 62.6,40.8 "Brightwood Grove"
+  explore 74.4,33.7 "Manor Mistmantle"
+  explore 77.1,44.9 "Darkshire" -- Alliance town: Horde characters only need to touch its edge
+  explore 80.1,70 "Tranquil Gardens Cemetery"
+
+step Duskwood (2/3)
+  explore 64.1,73 "The Rotting Orchard"
+  explore 49.2,73.4 "The Yorgen Farmstead"
+  explore 36.2,73.4 "Vul'Gol Ogre Mound"
+  explore 21.7,69.2 "Addle's Stead"
+  explore 20.7,56.1 "Raven Hill"
+  explore 20.2,41.9 "Raven Hill Cemetery"
+
+step Duskwood (3/3)
+  explore 10,44.5 "The Hushed Bank"

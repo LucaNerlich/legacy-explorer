@@ -1,0 +1,23 @@
+# Silithus: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/silithus
+title Silithus
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Silithus
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Silithus toward Explore Azeroth and the Explorer Legacy Point.
+
+step Silithus (1/2)
+  tip 7 areas to discover here, around level 55. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 23.2,17.6 "The Crystal Vale"
+  explore 44.9,24.3 "Hive'Ashi"
+  explore 50.2,48.5 "Twilight Base Camp"
+  explore 62.4,53.1 "Southwind Village"
+  explore 57.1,80.5 "Hive'Regal"
+  explore 28.9,95.1 "The Scarab Wall"
+
+step Silithus (2/2)
+  explore 24.7,58.4 "Hive'Zora"

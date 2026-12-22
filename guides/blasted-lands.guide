@@ -1,0 +1,28 @@
+# Blasted Lands: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/blasted-lands
+title Blasted Lands
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Blasted Lands
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Blasted Lands toward Explore Azeroth and the Explorer Legacy Point.
+
+step Blasted Lands (1/2)
+  tip 9 areas to discover here, around levels 46-60. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 48.7,29.9 "Rise of the Defiler"
+  explore 39.7,31.8 "Altar of Storms"
+  explore 50.4,44.2 "Dreadmaul Post"
+  explore 62.9,33.3 "Serpent's Coil"
+  explore 64.4,18.3 "Nethergarde Keep" -- Alliance town: Horde characters only need to touch its edge
+  explore 55.9,13.8 "Garrison Armory"
+
+step Blasted Lands (2/2)
+  explore 43.2,14.2 "Dreadmaul Hold"
+  explore 37.9,62.5 "The Tainted Scar"
+
+step Blasted Lands: later areas
+  tip These areas sit at level 60 or above. Skip this step and come back when the zone is safe.
+  explore 58.4,56.5 "The Dark Portal" -- This is a level 63 area. Come back when you can survive the approach.

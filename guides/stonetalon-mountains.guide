@@ -1,0 +1,27 @@
+# Stonetalon Mountains: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/stonetalon-mountains
+title Stonetalon Mountains
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Stonetalon Mountains
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Stonetalon Mountains toward Explore Azeroth and the Explorer Legacy Point.
+
+step Stonetalon Mountains (1/2)
+  tip 11 areas to discover here, around levels 15-25. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 72.9,94.7 "Malaka'jin" -- Horde town: Alliance characters only need to touch its edge
+  explore 77.3,92.4 "Camp Aparaje"
+  explore 75.6,86.8 "Grimtotem Post"
+  explore 64.9,92.8 "Boulderslide Ravine"
+  explore 54.4,74.9 "Sishir Canyon"
+  explore 60.4,68.5 "Webwinder Path"
+
+step Stonetalon Mountains (2/2)
+  explore 46.4,58.4 "Sun Rock Retreat" -- Horde town: Alliance characters only need to touch its edge
+  explore 31.9,67 "The Charred Vale"
+  explore 49.2,40.8 "Mirkfallon Lake"
+  explore 69.9,50.5 "Windshear Crag"
+  explore 37.2,13.5 "Stonetalon Peak" -- Alliance town: Horde characters only need to touch its edge

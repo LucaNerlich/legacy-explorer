@@ -1,0 +1,33 @@
+# Silverpine Forest: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/silverpine-forest
+title Silverpine Forest
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Silverpine Forest
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Silverpine Forest toward Explore Azeroth and the Explorer Legacy Point.
+
+step Silverpine Forest (1/3)
+  tip 15 areas to discover here, around levels 10-20. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 40.4,28.4 "North Tide's Hollow"
+  explore 46.4,21.7 "The Dead Field"
+  explore 54.1,22.8 "The Shining Strand"
+  explore 56.6,10.5 "Malden's Orchard"
+  explore 37.4,15.7 "The Skittering Dark"
+  explore 44.7,40.8 "The Sepulcher" -- Horde town: Alliance characters only need to touch its edge
+
+step Silverpine Forest (2/3)
+  explore 55.4,36.3 "The Decrepit Ferry"
+  explore 56.1,48.3 "Deep Elem Mine"
+  explore 46.9,53.9 "Olsen's Farthing"
+  explore 44.2,66.2 "Shadowfang Keep"
+  explore 44.9,73.7 "Pyrewood Village"
+  explore 46.4,86.1 "The Greymane Wall"
+
+step Silverpine Forest (3/3)
+  explore 58.9,72.2 "Beren's Peril"
+  explore 63.4,62.9 "Ambermill"
+  explore 71.9,28.8 "Fenris Isle"

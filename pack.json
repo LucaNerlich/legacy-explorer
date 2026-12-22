@@ -1,0 +1,10 @@
+{
+	"id": "azeroth-explorer",
+	"title": "Legacy Explorer",
+	"author": "Luca Nerlich",
+	"version": "1.0.0",
+	"license": "CC-BY-4.0",
+	"website": "https://github.com/LucaNerlich/legacy-explorer",
+	"source": "Zone routes from the Forever client's map overlays",
+	"notes": "Community addon for Polestar by Luca Nerlich: one guide per zone for Explore Azeroth"
+}

@@ -1,0 +1,40 @@
+# Tanaris: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/tanaris
+title Tanaris
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Tanaris
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Tanaris toward Explore Azeroth and the Explorer Legacy Point.
+
+step Tanaris (1/4)
+  tip 20 areas to discover here, around levels 40-50. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 51.1,27.3 "Gadgetzan"
+  explore 59.9,24.7 "Noonshade Ruins"
+  explore 66.9,21.3 "Steamwheedle Port"
+  explore 66.9,33.3 "Zalashji's Den"
+  explore 59.6,37.8 "Waterspring Field"
+  explore 53.1,45.7 "Broken Pillar"
+
+step Tanaris (2/4)
+  explore 45.7,42.7 "Abyssal Sands"
+  explore 34.7,45.7 "The Noxious Lair"
+  explore 41.9,56.1 "Dunemaul Compound"
+  explore 46.7,65.1 "Eastmoon Ruins"
+  explore 40.2,71.5 "Southmoon Ruins"
+  explore 36.9,80.5 "Valley of the Watchers"
+
+step Tanaris (3/4)
+  explore 30.7,62.5 "Thistleshrub Valley"
+  explore 54.4,70.7 "The Gaping Chasm"
+  explore 62.4,59.5 "Southbreak Shore"
+  explore 64.1,49.4 "Caverns of Time"
+  explore 71.6,47.2 "Lost Rigger Cove"
+  explore 39.9,28.4 "Sandsorrow Watch"
+
+step Tanaris (4/4)
+  explore 37.4,12.7 "Zul'Farrak"
+  explore 54.9,91.7 "Land's End Beach"

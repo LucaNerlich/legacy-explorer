@@ -1,0 +1,32 @@
+# The Hinterlands: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/the-hinterlands
+title The Hinterlands
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone The Hinterlands
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of The Hinterlands toward Explore Azeroth and the Explorer Legacy Point.
+
+step The Hinterlands (1/3)
+  tip 14 areas to discover here, around levels 41-49. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 14.7,50.5 "Aerie Peak" -- Alliance town: Horde characters only need to touch its edge
+  explore 22.7,38.2 "Plaguemist Ravine"
+  explore 31.4,43 "Quel'Danil Lodge"
+  explore 40.2,58.4 "Valorwind Lake"
+  explore 50.1,53.5 "The Creeping Ruin"
+  explore 48.7,66.2 "The Altar of Zul"
+
+step The Hinterlands (2/3)
+  explore 62.4,69.6 "Jintha'Alor" -- Elite trolls hold the upper terraces. Discover it from the bottom.
+  explore 79.3,68.9 "The Overlook Cliffs"
+  explore 70.1,50.5 "Shaol'watha"
+  explore 59.1,43 "Skulk Rock"
+  explore 49.7,37.1 "Agol'watha"
+  explore 64.1,25.4 "Seradane"
+
+step The Hinterlands (3/3)
+  explore 28.2,61.8 "Hiri'watha"
+  explore 34.7,71.5 "Shadra'Alor"

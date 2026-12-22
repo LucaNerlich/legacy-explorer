@@ -1,0 +1,23 @@
+# Searing Gorge: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/searing-gorge
+title Searing Gorge
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Searing Gorge
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Searing Gorge toward Explore Azeroth and the Explorer Legacy Point.
+
+step Searing Gorge (1/2)
+  tip 7 areas to discover here, around levels 43-56. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 69.4,76.3 "Tanner Camp"
+  explore 64.9,58.8 "Grimesilt Dig Site"
+  explore 46.2,49.4 "The Cauldron"
+  explore 27.9,33.7 "Firewatch Ridge"
+  explore 67.4,29.2 "Dustfire Valley"
+  explore 44.9,84.2 "The Sea of Cinders"
+
+step Searing Gorge (2/2)
+  explore 23,73.4 "Blackchar Cave"

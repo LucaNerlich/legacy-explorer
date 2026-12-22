@@ -1,0 +1,32 @@
+# Winterspring: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/winterspring
+title Winterspring
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Winterspring
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Winterspring toward Explore Azeroth and the Explorer Legacy Point.
+
+step Winterspring (1/2)
+  tip 13 areas to discover here, around levels 55-60. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 33.4,36.7 "Frostfire Hot Springs"
+  explore 40.2,43.4 "Timbermaw Post"
+  explore 53.1,43.4 "Lake Kel'Theril"
+  explore 60.9,37.8 "Everlook"
+  explore 68.4,36.7 "Winterfall Village"
+  explore 68.1,45.7 "Ice Thistle Hills"
+
+step Winterspring (2/2)
+  explore 58.4,58 "Mazthoril"
+  explore 65.4,61.8 "Owl Wing Thicket"
+  explore 49.7,28.4 "Starfall Village"
+  explore 49.4,12.7 "Frostsaber Rock"
+  explore 64.6,17.2 "The Hidden Grove"
+
+step Winterspring: later areas
+  tip These areas sit at level 60 or above. Skip this step and come back when the zone is safe.
+  explore 57.9,83.1 "Darkwhisper Gorge"
+  explore 61.9,68.5 "Frostwhisper Gorge"

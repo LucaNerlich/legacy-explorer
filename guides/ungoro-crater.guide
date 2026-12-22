@@ -1,0 +1,23 @@
+# Un'Goro Crater: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/ungoro-crater
+title Un'Goro Crater
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Un'Goro Crater
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Un'Goro Crater toward Explore Azeroth and the Explorer Legacy Point.
+
+step Un'Goro Crater (1/2)
+  tip 7 areas to discover here, around levels 48-55. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 69.6,63.2 "The Marshlands"
+  explore 50.4,49.8 "Fire Plume Ridge"
+  explore 30.2,50.1 "Golakka Hot Springs"
+  explore 37.2,74.1 "Terror Run"
+  explore 51.6,80.1 "The Slithering Scar"
+  explore 72.4,34.8 "Ironstone Plateau"
+
+step Un'Goro Crater (2/2)
+  explore 50.6,20.6 "Lakkari Tar Pits"

@@ -1,0 +1,20 @@
+# Deadwind Pass: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/deadwind-pass
+title Deadwind Pass
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Deadwind Pass
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Deadwind Pass toward Explore Azeroth and the Explorer Legacy Point.
+
+step Deadwind Pass
+  tip 3 areas to discover here, around levels 50-60. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 45.2,35.9 "Deadman's Crossing"
+  explore 58.6,64.7 "The Vice"
+
+step Deadwind Pass: later areas
+  tip These areas sit at level 60 or above. Skip this step and come back when the zone is safe.
+  explore 42.7,68.9 "Karazhan" -- High-level undead surround the tower. Discover it from the road.

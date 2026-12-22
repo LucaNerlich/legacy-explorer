@@ -1,0 +1,27 @@
+# Durotar: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/durotar
+title Durotar
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Durotar
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Durotar toward Explore Azeroth and the Explorer Legacy Point.
+
+step Durotar (1/2)
+  tip 11 areas to discover here, around levels 5-10. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 44.4,67 "Valley of Trials" -- Horde town: Alliance characters only need to touch its edge
+  explore 48.9,79.3 "Kolkar Crag"
+  explore 56.1,73 "Sen'jin Village" -- Horde town: Alliance characters only need to touch its edge
+  explore 65.4,84.6 "Echo Isles"
+  explore 57.6,56.1 "Tiragarde Keep"
+  explore 54.6,42.7 "Razor Hill" -- Horde town: Alliance characters only need to touch its edge
+
+step Durotar (2/2)
+  explore 41.2,43.4 "Razormane Grounds"
+  explore 40.7,24.3 "Thunder Ridge"
+  explore 52.4,24.7 "Drygulch Ravine"
+  explore 53.6,12 "Skull Rock"
+  explore 46.9,5.2 "Orgrimmar" -- Horde town: Alliance characters only need to touch its edge

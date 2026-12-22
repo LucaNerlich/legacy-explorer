@@ -1,0 +1,25 @@
+# Thousand Needles: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/thousand-needles
+title Thousand Needles
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Thousand Needles
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Thousand Needles toward Explore Azeroth and the Explorer Legacy Point.
+
+step Thousand Needles (1/2)
+  tip 9 areas to discover here, around levels 24-35. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 47.9,41.2 "Splithoof Crag"
+  explore 46.2,52.8 "Freewind Post" -- Horde town: Alliance characters only need to touch its edge
+  explore 62.4,55 "Windbreak Canyon"
+  explore 78.3,73 "The Shimmering Flats"
+  explore 30.7,47.5 "The Screeching Canyon"
+  explore 34.9,36.3 "Darkcloud Pinnacle"
+
+step Thousand Needles (2/2)
+  explore 32.2,22.5 "The Great Lift"
+  explore 16.2,17.6 "Camp E'thok"
+  explore 15.9,42.4 "Highperch"

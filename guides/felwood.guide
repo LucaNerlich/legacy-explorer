@@ -1,0 +1,28 @@
+# Felwood: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/felwood
+title Felwood
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Felwood
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Felwood toward Explore Azeroth and the Explorer Legacy Point.
+
+step Felwood (1/2)
+  tip 12 areas to discover here, around levels 47-54. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 49.2,91.3 "Deadwood Village"
+  explore 57.6,87.9 "Morlos'Aran"
+  explore 51.6,79.7 "Emerald Sanctuary"
+  explore 41.2,82.7 "Jadefire Glen"
+  explore 37.9,69.2 "Ruins of Constellas"
+  explore 36.4,59.9 "Jaedenar"
+
+step Felwood (2/2)
+  explore 42.4,48.7 "Bloodvenom Falls"
+  explore 42.2,35.2 "Shatter Scar Vale"
+  explore 50.1,23.6 "Irontree Woods"
+  explore 41.2,18 "Jadefire Run"
+  explore 62.1,24.3 "Talonbranch Glade" -- Alliance town: Horde characters only need to touch its edge
+  explore 63.4,10.9 "Felpaw Village"

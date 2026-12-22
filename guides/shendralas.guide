@@ -1,0 +1,23 @@
+# Shen'dralas: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/shendralas
+title Shen'dralas
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone map 2652
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Shen'dralas toward Explore Azeroth and the Explorer Legacy Point.
+
+step Shen'dralas (1/2)
+  tip 7 areas to discover here, with no exploration level in the client tables. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 29.6,77.1 "Outcast Hideaway"
+  explore 50.1,63.5 "Shen'dralas"
+  explore 62.2,55.3 "Magram Front"
+  explore 72.7,73.1 "Forlorn Gardens"
+  explore 74.9,31.1 "Bristleback Retreat"
+  explore 39,25.7 "Valley of Bones"
+
+step Shen'dralas (2/2)
+  explore 30.7,49.2 "Evenshade's Overlook"

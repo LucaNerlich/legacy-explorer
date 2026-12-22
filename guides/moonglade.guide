@@ -1,0 +1,15 @@
+# Moonglade: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/moonglade
+title Moonglade
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Moonglade
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Moonglade toward Explore Azeroth and the Explorer Legacy Point.
+
+step Moonglade
+  tip 1 area to discover here, around level 15. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 53.1,51.6 "Moonglade / Lake Elune'ara / Shrine of Remulos / Nighthaven" -- any one of these names counts

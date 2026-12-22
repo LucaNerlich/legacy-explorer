@@ -1,0 +1,25 @@
+# Darkshore: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/darkshore
+title Darkshore
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Darkshore
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Darkshore toward Explore Azeroth and the Explorer Legacy Point.
+
+step Darkshore (1/2)
+  tip 9 areas to discover here, around levels 11-19. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 42.7,57.6 "Ameth'Aran"
+  explore 39.2,43.8 "Auberdine" -- Alliance town: Horde characters only need to touch its edge
+  explore 44.9,36.3 "Bashal'Aran"
+  explore 53.6,33.3 "Cliffspring River"
+  explore 56.4,26.2 "Tower of Althalaxx"
+  explore 58.6,16.5 "Ruins of Mathystra"
+
+step Darkshore (2/2)
+  explore 42.9,77.1 "Grove of the Ancients"
+  explore 34.9,85.3 "Remtravel's Excavation"
+  explore 41.4,88.7 "The Master's Glaive"

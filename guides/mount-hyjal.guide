@@ -1,0 +1,25 @@
+# Mount Hyjal: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/mount-hyjal
+title Mount Hyjal
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone map 2482
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Mount Hyjal toward Explore Azeroth and the Explorer Legacy Point.
+
+step Mount Hyjal (1/2)
+  tip 9 areas to discover here, with no exploration level in the client tables. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 13.9,49.9 "Elderwild"
+  explore 24.2,52.7 "Mourning's Rest"
+  explore 33.8,42.3 "Cradle of Tranquility"
+  explore 54.4,37.3 "Dae'gun"
+  explore 50.6,59.1 "Shrine of Aviana"
+  explore 46.2,76.8 "Felblood Scar"
+
+step Mount Hyjal (2/2)
+  explore 28.8,70.6 "Malorne's Retreat"
+  explore 70.6,73 "Tainted Foothills"
+  explore 78.4,35.2 "Summit of Eternity"

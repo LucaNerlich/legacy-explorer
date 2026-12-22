@@ -1,0 +1,33 @@
+# Desolace: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/desolace
+title Desolace
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Desolace
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Desolace toward Explore Azeroth and the Explorer Legacy Point.
+
+step Desolace (1/3)
+  tip 15 areas to discover here, around levels 30-39. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 54.4,12.4 "Tethris Aran"
+  explore 64.9,9.4 "Nijel's Point" -- Alliance town: Horde characters only need to touch its edge
+  explore 75.8,22.8 "Sargeron"
+  explore 64.4,40.4 "Kormek's Hut"
+  explore 74.4,48.7 "Kolkar Village"
+  explore 71.1,73 "Magram Village"
+
+step Desolace (2/3)
+  explore 80.3,79.3 "Shadowbreak Ravine"
+  explore 53.4,79.3 "Mannoroc Coven"
+  explore 38.4,89.1 "Gelkis Village"
+  explore 25.4,70.4 "Shadowprey Village" -- Horde town: Alliance characters only need to touch its edge
+  explore 33.2,52 "Valley of Spears"
+  explore 50.6,58 "Kodo Graveyard"
+
+step Desolace (3/3)
+  explore 40.9,30.7 "Ethel Rethor"
+  explore 54.4,28.1 "Thunder Axe Fortress"
+  explore 28.9,8.2 "Ranazjar Isle"

@@ -1,0 +1,27 @@
+# Teldrassil: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/teldrassil
+title Teldrassil
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Teldrassil
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Teldrassil toward Explore Azeroth and the Explorer Legacy Point.
+
+step Teldrassil (1/2)
+  tip 11 areas to discover here, around levels 5-11. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 59.6,40 "Shadowglen" -- Alliance town: Horde characters only need to touch its edge
+  explore 46.9,35.6 "Wellspring Lake"
+  explore 37.9,36.3 "The Oracle Glade"
+  explore 46.4,57.3 "Ban'ethil Hollow"
+  explore 40.4,63.6 "Pools of Arlithrien"
+  explore 43.9,74.9 "Gnarlpine Hold"
+
+step Teldrassil (2/2)
+  explore 57.6,71.1 "Lake Al'Ameth"
+  explore 55.1,56.9 "Dolanaar" -- Alliance town: Horde characters only need to touch its edge
+  explore 65.6,57.6 "Starbreeze Village"
+  explore 55.6,90.9 "Rut'theran Village" -- Alliance town: Horde characters only need to touch its edge
+  explore 27.4,57.6 "Darnassus / Warrior's Terrace / Tradesmen's Terrace" -- any one of these names counts; Alliance town: Horde characters only need to touch its edge

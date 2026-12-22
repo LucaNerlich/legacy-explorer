@@ -1,0 +1,34 @@
+# Mulgore: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/mulgore
+title Mulgore
+category Exploration
+folder Explore Azeroth · Kalimdor
+levels 1-60
+coords live
+zone Mulgore
+keywords Explorer, Legacy, Explore Azeroth, Kalimdor, discovery
+why Uncover every area of Mulgore toward Explore Azeroth and the Explorer Legacy Point.
+
+step Mulgore (1/3)
+  tip 16 areas to discover here, around levels 5-10. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 46.7,82.9 "Red Cloud Mesa"
+  explore 61.4,80.8 "Brambleblade Ravine"
+  explore 60.4,68.1 "The Rolling Plains"
+  explore 51.9,68.9 "Winterhoof Water Well"
+  explore 47,62.4 "Bloodhoof Village" -- Horde town: Alliance characters only need to touch its edge
+  explore 37,64.6 "Palemane Rock"
+
+step Mulgore (2/3)
+  explore 36.3,52.2 "Bael'dun Digsite"
+  explore 44.4,50 "Thunderhorn Water Well"
+  explore 52,52.6 "Ravaged Caravan"
+  explore 57,55.4 "The Venture Co. Mine"
+  explore 49.5,39.8 "The Golden Plains"
+  explore 39.4,36.2 "Thunder Bluff" -- Horde town: Alliance characters only need to touch its edge
+
+step Mulgore (3/3)
+  explore 42.6,24.3 "Wildmane Water Well"
+  explore 50.6,20.5 "Windfury Ridge"
+  explore 57.8,31.6 "Red Rocks"
+  explore 36.9,16.8 "Skywatcher Plateau"

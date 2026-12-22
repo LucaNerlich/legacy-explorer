@@ -1,0 +1,40 @@
+# Zephras Isle: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/zephras-isle
+title Zephras Isle
+category Exploration
+folder Explore Azeroth · Zephras Isle
+levels 1-60
+coords live
+zone map 2521
+keywords Explorer, Legacy, Explore Azeroth, Zephras Isle, discovery
+why Uncover every area of Zephras Isle toward Explore Azeroth and the Explorer Legacy Point.
+
+step Zephras Isle (1/4)
+  tip 20 areas to discover here, around levels 3-12. Areas you already found tick themselves off. Zephras Isle is the Skyborne start; Explore Azeroth is the Eastern Kingdoms and Kalimdor, so this island is extra.
+  explore 41.1,29.6 "Thendal Grove"
+  explore 42.8,22 "Thendal Village"
+  explore 48.8,18.6 "Thendal Standing Stones / Thendal Village" -- any one of these names counts
+  explore 58,28.3 "Ruins of Ban'aethal"
+  explore 60.3,38.8 "Shadowgale Forest"
+  explore 62.3,50.3 "Shrine of Akir"
+
+step Zephras Isle (2/4)
+  explore 71.1,49.6 "Rohashi Spires"
+  explore 70,67.1 "East Pylon Watchtower"
+  explore 60,66.6 "Gustberry Lowlands"
+  explore 49.2,62 "Shen'dar Highlands"
+  explore 49.9,54.9 "Falaath Village"
+  explore 51.8,47.3 "Windsong Lake"
+
+step Zephras Isle (3/4)
+  explore 44.5,44.6 "Shen'dar Village"
+  explore 45.8,38.8 "Windsong Standing Stones"
+  explore 36.8,50.3 "Shen'dar Highlands"
+  explore 40.6,64 "West Pylon Watchtower"
+  explore 48.1,69.1 "Overlook Standing Stones"
+  explore 46.8,82 "Windfield Orchard"
+
+step Zephras Isle (4/4)
+  explore 54,81.2 "Fairweather Stables"
+  explore 62.7,78.7 "Valanaar / Valanaar Skydocks" -- any one of these names counts

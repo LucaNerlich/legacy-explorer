@@ -1,0 +1,27 @@
+# Loch Modan: every discoverable map area, nearest neighbour from the lowest-level area.
+# Coordinates are the Forever client's overlay centres (live map frame).
+guide azeroth-explorer/loch-modan
+title Loch Modan
+category Exploration
+folder Explore Azeroth · Eastern Kingdoms
+levels 1-60
+coords live
+zone Loch Modan
+keywords Explorer, Legacy, Explore Azeroth, Eastern Kingdoms, discovery
+why Uncover every area of Loch Modan toward Explore Azeroth and the Explorer Legacy Point.
+
+step Loch Modan (1/2)
+  tip 11 areas to discover here, around levels 10-18. Areas you already found tick themselves off. Open this guide while you quest here: Explore Azeroth needs every area of every zone map on one character.
+  explore 22.5,15.3 "North Gate Pass"
+  explore 34.4,21.7 "Silver Stream Mine"
+  explore 47.9,12.7 "Stonewrought Dam"
+  explore 70.9,25.1 "Mo'grosh Stronghold"
+  explore 50.1,42.3 "The Loch"
+  explore 34.9,46 "Thelsamar" -- Alliance town: Horde characters only need to touch its edge
+
+step Loch Modan (2/2)
+  explore 45.2,68.9 "Grizzlepaw Ridge"
+  explore 34.9,77.8 "Stonesplinter Valley"
+  explore 20.5,73.7 "Valley of Kings"
+  explore 69.4,65.5 "Ironband's Excavation Site"
+  explore 83.1,62.9 "The Farstrider Lodge"
