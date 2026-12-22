@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="640" viewBox="0 0 1920 640">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14283a"/>
+      <stop offset="48%" stop-color="#1d4450"/>
+      <stop offset="100%" stop-color="#0b1c22"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f3dc96"/>
+      <stop offset="50%" stop-color="#d4a84b"/>
+      <stop offset="100%" stop-color="#f3dc96"/>
+    </linearGradient>
+    <linearGradient id="forest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f6a4a"/>
+      <stop offset="100%" stop-color="#163528"/>
+    </linearGradient>
+    <linearGradient id="desert" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c4883a"/>
+      <stop offset="100%" stop-color="#6e3e1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="640" fill="url(#sky)"/>
+  <circle cx="1540" cy="150" r="54" fill="#f0d58a" opacity="0.85"/>
+  <circle cx="1540" cy="150" r="86" fill="#f0d58a" opacity="0.12"/>
+  <path d="M0 360 C180 300 280 250 430 290 C560 324 640 250 780 286 C860 308 900 350 960 368 L960 640 L0 640 Z" fill="url(#forest)"/>
+  <path d="M0 430 C160 390 300 410 470 370 C620 336 740 400 960 430 L960 640 L0 640 Z" fill="#10281e"/>
+  <path d="M960 350 C1100 300 1220 270 1360 310 C1500 350 1640 300 1920 340 L1920 640 L960 640 Z" fill="url(#desert)"/>
+  <path d="M960 450 C1140 410 1320 470 1500 430 C1660 398 1800 450 1920 430 L1920 640 L960 640 Z" fill="#4a2814"/>
+  <path d="M210 318 L250 250 L292 318 Z" fill="#d8c48a" opacity="0.9"/>
+  <path d="M1680 332 L1724 248 L1770 332 Z" fill="#f0d2a0" opacity="0.85"/>
+  <path d="M240 430 C420 390 620 470 860 410 C1100 350 1320 470 1580 400" fill="none" stroke="#f6e2a4" stroke-width="4" stroke-dasharray="10 14" opacity="0.85"/>
+  <g fill="#f6e2a4">
+    <circle cx="240" cy="430" r="8"/>
+    <circle cx="520" cy="418" r="8"/>
+    <circle cx="860" cy="410" r="8"/>
+    <circle cx="1180" cy="404" r="8"/>
+    <circle cx="1580" cy="400" r="8"/>
+  </g>
+  <g transform="translate(960 292)">
+    <circle r="46" fill="#0c242c" stroke="url(#gold)" stroke-width="5"/>
+    <polygon points="0,-34 8,-8 0,-2 -8,-8" fill="#f6e2a4"/>
+    <polygon points="0,34 8,8 0,2 -8,8" fill="#c9963a"/>
+    <polygon points="-34,0 -8,8 -2,0 -8,-8" fill="#e8c56a"/>
+    <polygon points="34,0 8,8 2,0 8,-8" fill="#b8862e"/>
+    <circle r="6" fill="#f6e2a4"/>
+  </g>
+  <text x="960" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="92" fill="url(#gold)" letter-spacing="2">Legacy Explorer</text>
+  <text x="960" y="222" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#f4efe4" letter-spacing="6">EXPLORE AZEROTH</text>
+</svg>
